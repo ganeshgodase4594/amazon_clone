@@ -28,11 +28,11 @@ const List<String> categoryLogos = [
 ];
 
 const List<String> largeAds = [
-  "https://m.media-amazon.com/images/I/51QISbJp5-L._SX3000_.jpg",
-  "https://m.media-amazon.com/images/I/61jmYNrfVoL._SX3000_.jpg",
-  "https://m.media-amazon.com/images/I/612a5cTzBiL._SX3000_.jpg",
-  "https://m.media-amazon.com/images/I/61fiSvze0eL._SX3000_.jpg",
-  "https://m.media-amazon.com/images/I/61PzxXMH-0L._SX3000_.jpg",
+  "https://images.unsplash.com/photo-1607082349566-187342175e2f?w=2000&q=80",
+  "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=2000&q=80",
+  "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=2000&q=80",
+  "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=2000&q=80",
+  "https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=2000&q=80",
 ];
 
 const List<String> smallAds = [
@@ -49,6 +49,5 @@ const List<String> adItemNames = [
   "Pay Bills",
 ];
 
-//Dont even attemp to scroll to the end of this manually lmao
 const String amazonLogo =
     "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Amazon_logo.svg/2560px-Amazon_logo.svg.png";
