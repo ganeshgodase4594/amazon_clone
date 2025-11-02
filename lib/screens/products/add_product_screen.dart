@@ -314,6 +314,7 @@ class _AddProductScreenState extends State<AddProductScreen> {
               ),
               const SizedBox(height: 10),
 
+              // Replace the image display section (around line 305-325) with this:
               if (_useImagePicker)
                 GestureDetector(
                   onTap: _pickImage,
@@ -334,9 +335,15 @@ class _AddProductScreenState extends State<AddProductScreen> {
                                         _selectedImage!,
                                         fit: BoxFit.cover,
                                       )
-                                      : Image.network(
-                                        _selectedXFile!.path,
+                                      : _selectedXFile != null
+                                      ? Image.file(
+                                        File(_selectedXFile!.path),
                                         fit: BoxFit.cover,
+                                      )
+                                      : const Center(
+                                        child: Text(
+                                          'Image selected but cannot be displayed',
+                                        ),
                                       ),
                             )
                             : const Center(
